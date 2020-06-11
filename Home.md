@@ -10,6 +10,8 @@ Dans le `js/components`, vous pourrez retrouvez nos tests dans le dossier du __t
 
 La partie back-end se trouve dans le dossier `src`. Les entités de nos tables de base de données se trouve dans le dossier `Entity`. Dans le dossier `Controller`, vous trouverez `ReactController` qui est le controller principale de notre site web qui est redirigé vers le controller React situé dans `Home.js` dans la partie front-end. L'api se trouve dans le fichier `APIController`.
 
+![Front-end](https://github.com/sebfoothock/Quinoa/blob/master/assets.PNG)
+
 # Déploiement
 
 Le déploiement sur le serveur de notre projet se faisait grâce à GIT.

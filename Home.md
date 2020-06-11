@@ -12,6 +12,8 @@ La partie back-end se trouve dans le dossier `src`. Les entités de nos tables d
 
 ![Front-end](https://github.com/sebfoothock/Quinoa/blob/master/assets.PNG)
 
+![Back-end](https://github.com/sebfoothock/Quinoa/blob/master/backend.PNG)
+
 # Déploiement
 
 Le déploiement sur le serveur de notre projet se faisait grâce à GIT.
